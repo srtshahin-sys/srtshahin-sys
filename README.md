@@ -18,11 +18,11 @@ Results-driven full-stack mechatronics engineer specializing in end-to-end indus
 ## Featured Portfolio
 
 Explore detailed case studies of my hardware development lifecycle:
-* [**hardware-portfolio**](srtshahin-sys/hardware-portfolio)
-  * [Industrial Elevator Control System](./hardware-portfolio/01-Elevator-Controller) (STM32 / RS-485 / VFD Panel)
-  * [Custom FDM 3D Printer](./hardware-portfolio/02-FDM-3D-Printer) (Mechatronics, Dual-Z Linear Rails & Klipper/Mainsail)
-  * [3-Stop Hydraulic & Traction Hoist Controller](./hardware-portfolio/03-Hoist-Controller) (Altium Designer / 7× Opto-Isolated Inputs / 6-Board Batch & Prototype)
-  * [Mechanical CAD & Mechatronic Assemblies](./hardware-portfolio/04-CATIA-Mechanical-CAD) (CATIA V5 / Parametric Assemblies / Snap-Fit DFM / ECAD-MCAD Co-Design)
+* [**hardware-portfolio**](https://github.com/srtshahin-sys/hardware-portfolio)
+  * [Industrial Elevator Control System](https://github.com/srtshahin-sys/hardware-portfolio/tree/main/01-Elevator-Controller) (STM32 / RS-485 / VFD Panel)
+  * [Custom FDM 3D Printer](https://github.com/srtshahin-sys/hardware-portfolio/tree/main/02-FDM-3D-Printer) (Mechatronics, Dual-Z Linear Rails & Klipper/Mainsail)
+  * [3-Stop Hydraulic & Traction Hoist Controller](https://github.com/srtshahin-sys/hardware-portfolio/tree/main/03-Hoist-Controller) (Altium Designer / 7× Opto-Isolated Inputs / 6-Board Batch & Prototype)
+  * [Mechanical CAD & Mechatronic Assemblies](https://github.com/srtshahin-sys/hardware-portfolio/tree/main/04-CATIA-Mechanical-CAD) (CATIA V5 / Parametric Assemblies / Snap-Fit DFM / ECAD-MCAD Co-Design)
 
 ## Contact & Collaboration
 
