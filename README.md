@@ -18,7 +18,7 @@ Results-driven full-stack mechatronics engineer specializing in end-to-end indus
 ## Featured Portfolio
 
 Explore detailed case studies of my hardware development lifecycle:
-* [**hardware-portfolio**](./hardware-portfolio)
+* [**hardware-portfolio**](srtshahin-sys/hardware-portfolio)
   * [Industrial Elevator Control System](./hardware-portfolio/01-Elevator-Controller) (STM32 / RS-485 / VFD Panel)
   * [Custom FDM 3D Printer](./hardware-portfolio/02-FDM-3D-Printer) (Mechatronics, Dual-Z Linear Rails & Klipper/Mainsail)
   * [3-Stop Hydraulic & Traction Hoist Controller](./hardware-portfolio/03-Hoist-Controller) (Altium Designer / 7× Opto-Isolated Inputs / 6-Board Batch & Prototype)
