@@ -1,4 +1,5 @@
-# Shahin Sorati Jahromi — Industrial Electronics & Embedded Hardware Engineer
+# Shahin Sorati Jahromi * ( شاهین سرعتی جهرمی ) 
+# Industrial Electronics & Embedded Hardware Engineer
 ### Founder & Technical Director | 14+ Years Experience (Since 2012)
 
 ---
