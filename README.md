@@ -31,16 +31,15 @@ hardware-portfolio/
 └── README.md
 ```
 
-## Projects Overview
+## Featured Portfolio
 
-| Project | Scope | Core Tech | Status |
-| :--- | :--- | :--- | :--- |
-| [**Industrial Elevator Controller**](./01-Elevator-Controller/README.md) | Main Controller & Car-Top Interface Design | STM32, RS-485, 110V Safety Loops, EAGLE | Bench Validated |
-| [**Custom FDM 3D Printer**](./02-FDM-3D-Printer/README.md) | Full Mechatronic Build, Enclosure & Klipper Calibration | Linear Rails, Dual-Z, Klipper/Mainsail, Motion Electronics | Functional |
-| [**3-Stop Hydraulic & Traction Hoist Controller**](./03-Hoist-Controller/README.md) | Schematic, 2-Layer PCB, 6-Board Batch & Prototype Assembly | Altium Designer, Opto-Isolated 24V I/O, Dual Relay Drive, HV Isolation Slots | Fabricated & Assembled |
-| [**Mechanical CAD & Mechatronic Assemblies**](./04-CATIA-Mechanical-CAD/README.md) | Parametric Multi-Body Assemblies, Snap-Fit Components & DFM | CATIA V5, Parametric Modeling, ECAD-MCAD Co-Design | Design Complete |
-
-## Scope & IP Notice
+Explore detailed case studies of my hardware development lifecycle:
+* [**hardware-portfolio**](https://github.com/srtshahin-sys/hardware-portfolio)
+  * [Industrial Elevator Control System](https://github.com/srtshahin-sys/hardware-portfolio/tree/main/01-Elevator-Controller) (STM32 / RS-485 / VFD Panel)
+  * [Custom FDM 3D Printer](https://github.com/srtshahin-sys/hardware-portfolio/tree/main/02-FDM-3D-Printer) (Mechatronics, Dual-Z Linear Rails & Klipper/Mainsail)
+  * [3-Stop Hydraulic & Traction Hoist Controller](https://github.com/srtshahin-sys/hardware-portfolio/tree/main/03-Hoist-Controller) (Altium Designer / 7× Opto-Isolated Inputs / 6-Board Batch & Prototype)
+  * [Mechanical CAD & Mechatronic Assemblies](https://github.com/srtshahin-sys/hardware-portfolio/tree/main/04-CATIA-Mechanical-CAD) (CATIA V5 / Parametric Assemblies / Snap-Fit DFM / ECAD-MCAD Co-Design)
+ce
 
 **Important:** To respect intellectual property and NDA agreements, editable CAD source files (`.SchDoc`/`.PcbDoc`/EAGLE files), production Gerber packages, complete BOMs, compiled/source firmware, and customer-specific field data are **withheld** from this public repository.
 
